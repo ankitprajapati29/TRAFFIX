@@ -1,4 +1,5 @@
-\<div align="center">
+
+<div align="center">
 
 # 🚗 TRAFFIX
 
@@ -6,15 +7,23 @@
 
 A logic-based vehicle movement puzzle game where players solve traffic grid challenges by strategically moving vehicles and clearing the path for the target vehicle.
 
-\<br/>
+<br/>
 
-\<a href="[https://ankitprajapati29.github.io/TRAFFIX/](https://ankitprajapati29.github.io/TRAFFIX/)">   \<img src="[https://img.shields.io/badge/🚀\_LIVE_WEBSITE-Play_TRAFFIX-16a34a?style=for-the-badge](https://img.shields.io/badge/🚀_LIVE_WEBSITE-Play_TRAFFIX-16a34a?style=for-the-badge)" alt="Live Website"/> \</a> \<a href="[https://github.com/ankitprajapati29/TRAFFIX](https://github.com/ankitprajapati29/TRAFFIX)">   \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" alt="GitHub Repository"/> \</a>
+<a href="https://ankitprajapati29.github.io/TRAFFIX/">
+  <img src="https://img.shields.io/badge/🚀_LIVE_WEBSITE-Play_TRAFFIX-16a34a?style=for-the-badge" alt="Live Website"/>
+</a>
+<a href="https://github.com/ankitprajapati29/TRAFFIX">
+  <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" alt="GitHub Repository"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/HTML5-Structure-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-Structure-E34F26?style=flat-square\&logo=html5\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square\&logo=css3\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/JavaScript-Game_Logic-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Game_Logic-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/DSA-Core_Concepts-8A2BE2?style=flat-square](https://img.shields.io/badge/DSA-Core_Concepts-8A2BE2?style=flat-square)"/>
+<img src="https://img.shields.io/badge/HTML5-Structure-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-Game_Logic-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/DSA-Core_Concepts-8A2BE2?style=flat-square"/>
 
-\</div>
+</div>
 
 ---
 
@@ -40,29 +49,29 @@ TRAFFIX is also designed as a practical **Data Structures and Algorithms (DSA) p
 
 ## ⚙️ Technology Stack
 
-| Layer           | Technologies             |
-| --------------- | ------------------------ |
-| Structure       | HTML5                    |
-| Styling         | CSS3                     |
-| Game Logic      | JavaScript               |
-| UI & Layout     | CSS                      |
+| Layer | Technologies |
+|---|---|
+| Structure | HTML5 |
+| Styling | CSS3 |
+| Game Logic | JavaScript |
+| UI & Layout | CSS |
 | Data Structures | Arrays, Objects, 2D Grid |
-| Deployment      | GitHub Pages             |
-| Version Control | Git & GitHub             |
+| Deployment | GitHub Pages |
+| Version Control | Git & GitHub |
 
 ## 🧠 Data Structures & Algorithms Used
 
 TRAFFIX demonstrates the practical application of fundamental DSA concepts in an interactive puzzle environment.
 
-| DSA Concept         | Application in TRAFFIX                                                           |
-| ------------------- | -------------------------------------------------------------------------------- |
-| Arrays              | Store and manage vehicle records.                                                |
-| Objects             | Represent vehicle properties such as ID, position, length, direction, and color. |
-| 2D Grid / Matrix    | Represent the 6×6 game board.                                                    |
-| Coordinate System   | Track vehicle positions using row and column coordinates.                        |
-| Collision Detection | Check whether a vehicle's movement would overlap another vehicle.                |
-| Boundary Checking   | Ensure vehicles remain within the board dimensions.                              |
-| State Management    | Maintain and update vehicle positions and the current game state.                |
+| DSA Concept | Application in TRAFFIX |
+|---|---|
+| Arrays | Store and manage vehicle records. |
+| Objects | Represent vehicle properties such as ID, position, length, direction, and color. |
+| 2D Grid / Matrix | Represent the 6×6 game board. |
+| Coordinate System | Track vehicle positions using row and column coordinates. |
+| Collision Detection | Check whether a vehicle's movement would overlap another vehicle. |
+| Boundary Checking | Ensure vehicles remain within the board dimensions. |
+| State Management | Maintain and update vehicle positions and the current game state. |
 
 ### Why DSA in TRAFFIX?
 
@@ -160,19 +169,21 @@ TRAFFIX/
 
 ## 👨‍💻 Developer
 
-\<div align="center">
+<div align="center">
 
 ### Ankit Prajapati
 
 **Computer Engineering Student | Developer**
 
+<a href="https://github.com/ankitprajapati29">
+  <img src="https://img.shields.io/badge/GitHub-ankitprajapati29-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
 
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 **🚗 Built with logic, problem-solving, and JavaScript.**
 
@@ -180,4 +191,4 @@ TRAFFIX/
 
 **If you like TRAFFIX, consider giving this repository a ⭐**
 
-\</div>
+</div>
