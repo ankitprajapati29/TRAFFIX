@@ -1,0 +1,169 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101510" />
+  <meta name="description" content="TRAFFIX - Beat the Jam. Master the Grid." />
+
+  <title>TRAFFIX - Beat the Jam</title>
+
+  <link rel="stylesheet" href="./assets/tailwind.css" />
+  <link rel="stylesheet" href="./src/css/style.css" />
+</head>
+
+<body>
+  <div class="app-shell min-h-screen">
+
+    <!-- HEADER -->
+    <header class="topbar">
+      <a href="#" class="brand">
+        <span class="brand-mark">T</span>
+        <span>TRAF<span class="brand-accent">FIX</span></span>
+      </a>
+
+      <div class="header-center">
+        <span class="status-dot"></span>
+        PUZZLE MODE
+      </div>
+
+      <button
+        class="icon-button"
+        id="soundButton"
+        type="button"
+        aria-label="Toggle sound"
+        title="Toggle sound"
+      >
+        <svg
+          class="sound-svg"
+          xmlns="http://www.w3.org/2000/svg"
+          width="19"
+          height="19"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M11 5 6 9H3v6h3l5 4V5Z"/>
+          <path d="M15.5 8.5a5 5 0 0 1 0 7"/>
+          <path d="M19 5a10 10 0 0 1 0 14"/>
+        </svg>
+
+        <span id="soundIcon" hidden></span>
+      </button>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main-layout">
+
+      <!-- INTRO -->
+      <section class="game-intro">
+        <div class="eyebrow">THE PARKING PUZZLE</div>
+
+        <h1>
+          Beat the <span>Jam.</span><br />
+          Master the Grid.
+        </h1>
+
+        <p>Think ahead. Clear the path. Get your car out.</p>
+      </section>
+
+      <!-- GAME PANEL -->
+      <section class="game-panel">
+
+        <div class="game-top">
+          <div>
+            <div class="level-label">CURRENT CHALLENGE</div>
+            <h2>Level <span id="levelNumber">01</span></h2>
+          </div>
+
+          <div class="difficulty">
+            <span class="difficulty-dot"></span>
+            BEGINNER
+          </div>
+        </div>
+
+        <!-- BOARD -->
+        <div class="board-wrap">
+
+          <div class="exit-label">
+            <span>EXIT</span>
+            <span class="exit-arrow">&rarr;</span>
+          </div>
+
+          <div
+            class="game-board"
+            id="gameBoard"
+            aria-label="6 by 6 parking puzzle board"
+          ></div>
+
+        </div>
+
+        <!-- BOARD FOOTER -->
+        <div class="board-footer">
+
+          <span>
+            <span class="legend-car"></span>
+            YOUR CAR
+          </span>
+
+          <button
+            class="board-restart-button"
+            id="resetButton"
+            type="button"
+            aria-label="Restart current level"
+          >
+            &#8635; RESTART
+          </button>
+          <button class="board-hint-button" id="hintButton" type="button">💡 HINT</button>
+
+          <span>DRAG TO MOVE</span>
+
+        </div>
+
+              <div class="hint-panel" id="hintPanel" hidden>
+          <p id="hintMessage" aria-live="polite"></p>
+          <span id="hintRemaining"></span>
+        </div>
+</section>
+
+      <!-- STATS -->
+      <aside class="game-stats">
+
+        <div class="stat-card">
+          <span class="stat-label">YOUR MOVES</span>
+          <strong id="moveCount">00</strong>
+          <span class="stat-note">Find the shortest route</span>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-label">BEST MOVES</span>
+          <strong id="bestMoves">&mdash;</strong>
+          <span class="stat-note">Your personal best</span>
+        </div>
+
+      </aside>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <span>
+        TRAF<span class="brand-accent">FIX</span> &copy; 2026
+      </span>
+
+      <span>BUILT FOR THE THINKERS.</span>
+    </footer>
+
+  </div>
+
+  <script type="module" src="./src/js/main.js"></script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,14 @@
+{
+  "name": "traffix",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./src/css/input.css -o ./assets/tailwind.css --watch",
+    "build": "npx @tailwindcss/cli -i ./src/css/input.css -o ./assets/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
