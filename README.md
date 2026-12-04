@@ -140,47 +140,6 @@ TRAFFIX/
 ├── assets/
 └── docs/
     └── PROJECT-PLAN.md
-```
-
-## 💻 Getting Started
-
-Follow these steps to run TRAFFIX locally.
-
-### Prerequisites
-
-- A modern web browser.
-- Git installed on your system.
-- Node.js and npm (if required by the project's configured scripts).
-
-### Installation
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/ankitprajapati29/TRAFFIX.git
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd TRAFFIX
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
-**4. Start the project**
-
-Use the development script configured in `package.json`:
-
-```bash
-npm run dev
-```
-
-If the project does not define a development script, open `index.html` in your browser or use a local static server.
 
 ## 🌐 Project Links
 
